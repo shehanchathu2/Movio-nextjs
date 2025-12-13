@@ -17,7 +17,7 @@ export type Movie = {
 }
 
 
-export type SearchResult = {
+export type SearchResults = {
         page: number;
         results: Movie[];
         total_pages: number;
