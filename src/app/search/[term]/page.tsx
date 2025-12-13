@@ -13,7 +13,7 @@ export default function SearchPage({ params: { term } }: Props) {
 
   return (
     <div>
-      welcome to the search page: {termToUse}
+      {/* /welcome to the search page: {termToUse} */}
     </div>
   )
 }

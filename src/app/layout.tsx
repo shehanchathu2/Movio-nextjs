@@ -25,7 +25,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <Headers />
+          {/* <Headers /> */}
           {children}
         </ThemeProvider>
       </body>
