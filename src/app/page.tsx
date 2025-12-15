@@ -15,7 +15,6 @@ export default async function Home() {
   return (
    
     <main className=''>
-      <h1>jbrevbi</h1>
       <div className='flex flex-col space-y-2 xl:mt-48'>
         <MoviesCarousel movies={upCommingMovie.results} title="UpComming" />
         <MoviesCarousel movies={topRatedMovie.results} title="Top Rated" />

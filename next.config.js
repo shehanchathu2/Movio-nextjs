@@ -11,7 +11,12 @@ const nextConfig = {
         protocol: "https",
         hostname: "upload.wikimedia.org",
         pathname: "/**",
-      }
+      },
+      {
+        protocol: "https",              // ✅ FIXED
+        hostname: "image.tmdb.org",
+        pathname: "/**",                // ✅ REQUIRED
+      },
     ],
   },
 };
