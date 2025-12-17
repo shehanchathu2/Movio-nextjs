@@ -13,9 +13,9 @@ const nextConfig = {
         pathname: "/**",
       },
       {
-        protocol: "https",              // ✅ FIXED
+        protocol: "https",             
         hostname: "image.tmdb.org",
-        pathname: "/**",                // ✅ REQUIRED
+        pathname: "/**",               
       },
     ],
   },

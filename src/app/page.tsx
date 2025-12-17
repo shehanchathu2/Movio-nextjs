@@ -15,8 +15,9 @@ export default async function Home() {
   return (
    
     <main className=''>
+
       <div className='flex flex-col space-y-2 xl:mt-48'>
-        <MoviesCarousel movies={upCommingMovie.results} title="UpComming" />
+        <MoviesCarousel movies={upCommingMovie.results} title="UpComming" isVerticle />
         <MoviesCarousel movies={topRatedMovie.results} title="Top Rated" />
         <MoviesCarousel movies={popularMovie.results} title="Popular" />
         {/* <MoviesCarousel movies={discoverMovie} title="Discover" /> */}  
@@ -24,5 +25,6 @@ export default async function Home() {
     </main>
   )
 }
+
 
 
