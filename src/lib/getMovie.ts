@@ -54,7 +54,7 @@ export async function getDiscoverMovie(id?:string,keyword?:string) {
 
 
 export async function getSearchdMovies(term:string) {
-    const url = new URL("https://api.themoviedb.org/3/search/movies");
+    const url = new URL("https://api.themoviedb.org/3/search/movie");
 
     url.searchParams.set("query", term);
 

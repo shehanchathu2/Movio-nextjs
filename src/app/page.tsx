@@ -19,11 +19,11 @@ export default async function Home() {
     <main className=''>
 
       <CarouseBannerWrapper />
-      <div className='flex flex-col space-y-2 xl:mt-48'>
+      <div className='flex flex-col space-y-2 xl:-mt-48'>
         <MoviesCarousel movies={upCommingMovie.results} title="UpComming"  />
         <MoviesCarousel movies={topRatedMovie.results} title="Top Rated" />
         <MoviesCarousel movies={popularMovie.results} title="Popular" />
-        {/* <MoviesCarousel movies={discoverMovie} title="Discover" /> */}  
+        {/* <MoviesCarousel movies={discoverMovie.results} title="Discover" />   */}
       </div>
     </main>
   )

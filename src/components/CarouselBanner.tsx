@@ -33,11 +33,14 @@ function CarouselBanner({ movies }: Props) {
                             src={getImagePath(movie.backdrop_path, true)}
                             alt=""
                             width={1920}
-                            height={1000}
+                            height={1080}
                         />
 
                         <div
-                            className='hidden md:inline absolute mt-0 top-0 pt-40 xl:pt-52 left-0 lg:mt-40 bg-transparent z-20'
+                            className='hidden lg:inline absolute mt-0 top-0 pt-40 
+                            xl:pt-52 left-0 lg:mt-40 bg-transparent z-20 h-full w-full 
+                            bg-gradient-to-r from-gray-900/90 via-transparent 
+                            to-transparent p-10 space-y-5 text-white'
                         >
                             <h2 className='text-5xl font-bold max-w-xl z-50'>
                                 {movie.title}
@@ -49,6 +52,8 @@ function CarouselBanner({ movies }: Props) {
                     </div>
                 ))}
             </div>
+
+            <div className='absolute top-0 bottom-0 bg-gradient-to-b from-gray-200/0 via-gray-900/25 to-gray-300 dark:to-[#1a1c29]'/>
         </div>
     )
 }
