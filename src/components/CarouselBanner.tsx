@@ -18,17 +18,34 @@ Autoplay.globalOptions = {
 
 function CarouselBanner({ movies }: Props) {
 
-    const [emblaRef] = useEmblaCarousel({ loop: true ,duration:200 }, [Autoplay()])
+    const [emblaRef] = useEmblaCarousel({ loop: true ,duration:100 }, [Autoplay()])
 
     return (
         <div
             ref={emblaRef}
-            className='overflow-hidden relative h-96 md:h-[500px] lg:h-[600px] xl:h-[700px] 2xl:h-[800px]'
+            className='overflow-hidden lg:-mt-40 relative cursor-pointer'
         >
-            <div>
+            <div className='flex'>
                 {movies.map((movie) => (
-                    <div key={movie.id}>
-                        hello
+                    <div key={movie.id} className='flex-full min-w-0 relative'>
+                        <Image
+                            key={movie.id}
+                            src={getImagePath(movie.backdrop_path, true)}
+                            alt=""
+                            width={1920}
+                            height={1000}
+                        />
+
+                        <div
+                            className='hidden md:inline absolute mt-0 top-0 pt-40 xl:pt-52 left-0 lg:mt-40 bg-transparent z-20'
+                        >
+                            <h2 className='text-5xl font-bold max-w-xl z-50'>
+                                {movie.title}
+                            </h2>
+                            <p className='max-w-xl line-clamp-3'> 
+                                {movie.overview.length > 200 ? movie.overview.slice(0, 200) + '...' : movie.overview}
+                            </p>
+                        </div>
                     </div>
                 ))}
             </div>
