@@ -18,7 +18,7 @@ function Header() {
                     height={50}
                     className='cursor-pointer'
                 /> */}
-                <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500 tracking-wide">Movio</h1>
+                <h1 className="text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-pink-500 tracking-wide z-50">Movio</h1>
 
             </Link>
             <div className='flex space-x-2'>

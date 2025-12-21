@@ -24,15 +24,15 @@ function MoviesCarousel({ title, movies, isVerticle }: Props) {
             <div
               key={movie.id}
               className={cn(isVerticle &&
-                "flex flex-col space-y-5 mb-5 items-center lg:flex-row "
+                "flex flex-col space-y-5 mb-5 items-center lg:flex-row max-w-5xl"
               )}>
               <MovieCard key={movie.id} movie={movie} />
               <div>
-                <p>
+                <p className='ml-8 mb-4'>
                   {movie.title} ({movie.release_date?.slice(0, 4)})
                 </p>
-                <hr />
-                <p className=''>{ movie.overview}</p>
+                <hr  className='ml-8 mb-2'/>
+                <p className='ml-8 mb-4'>{ movie.overview}</p>
               </div>
             </div>
           ))
