@@ -1,7 +1,6 @@
 import CarouseBannerWrapper from '@/components/CarouseBannerWrapper';
 import MoviesCarousel from '@/components/MoviesCarousel'
-import { getDiscoverMovie, getPopularMovie, getTopRatedMovie, getUpCommingMovie } from '@/lib/getMovie'
-import { Car } from 'lucide-react';
+import {  getPopularMovie, getTopRatedMovie, getUpCommingMovie } from '@/lib/getMovie'
 
 export default async function Home() {
 

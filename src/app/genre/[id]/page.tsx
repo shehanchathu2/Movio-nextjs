@@ -1,5 +1,4 @@
 import MoviesCarousel from '@/components/MoviesCarousel'
-import { Button } from '@/components/ui/button'
 import { getDiscoverMovie } from '@/lib/getMovie'
 import React from 'react'
 

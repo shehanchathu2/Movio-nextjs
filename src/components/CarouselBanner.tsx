@@ -3,10 +3,9 @@
 import { Movie } from '../../typings'
 import useEmblaCarousel from 'embla-carousel-react'
 import Autoplay from 'embla-carousel-autoplay'
-import { useEffect, useRef } from 'react'
 import Image from 'next/image'
 import getImagePath from '@/lib/getImagePath'
-import { cn } from '@/lib/utils'
+
 
 type Props = {
     movies: Movie[]

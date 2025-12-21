@@ -2,7 +2,6 @@ import React from 'react'
 import { Movie } from '../../typings';
 import MovieCard from './MovieCard';
 import { cn } from '@/lib/utils';
-import { is } from 'zod/locales';
 
 type Props = {
   title?: string;

@@ -15,7 +15,7 @@ async function fetchFromTMDB(url: URL, cacheTime?: number) {
             Authorization: `Bearer ${process.env.TMDB_API_KEY!}`,
         },
         next: {
-            revalidate: cacheTime ?? 86400, // Default cache time: 1 day
+            revalidate: cacheTime ?? 86400, 
         }
     };
     
@@ -28,18 +28,18 @@ async function fetchFromTMDB(url: URL, cacheTime?: number) {
 
 export async function getUpCommingMovie() {
     const url = new URL("https://api.themoviedb.org/3/movie/upcoming");
-    return await fetchFromTMDB(url, 3600); // Cache for 1 hour  
+    return await fetchFromTMDB(url, 3600);  
  }
 
 
 export async function getTopRatedMovie() {
     const url = new URL("https://api.themoviedb.org/3/movie/top_rated");
-    return await fetchFromTMDB(url, 3600); // Cache for 1 hour  
+    return await fetchFromTMDB(url, 3600);   
  }
 
  export async function getPopularMovie() {
     const url = new URL("https://api.themoviedb.org/3/movie/popular");
-    return await fetchFromTMDB(url, 3600); // Cache for 1 hour  
+    return await fetchFromTMDB(url, 3600); 
  }
 
 export async function getDiscoverMovie(id?:string,keyword?:string) {
@@ -48,7 +48,7 @@ export async function getDiscoverMovie(id?:string,keyword?:string) {
     keyword && url.searchParams.set("with_keywords", keyword);
     id && url.searchParams.set("with_genres", id);
 
-    const data = await fetchFromTMDB(url, 86400); // Cache for 1 day
+    const data = await fetchFromTMDB(url, 86400); 
     return data.results;
 }
 
@@ -58,7 +58,7 @@ export async function getSearchdMovies(term:string) {
 
     url.searchParams.set("query", term);
 
-    const data = await fetchFromTMDB(url, 3600); // Cache for 1 hour
+    const data = await fetchFromTMDB(url, 3600); 
     return data.results;
 }
 

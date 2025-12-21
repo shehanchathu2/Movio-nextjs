@@ -1,7 +1,6 @@
-import { Headset } from 'lucide-react'
+
 import React from 'react'
 import Link from 'next/link'
-import Image from 'next/image'
 import { ModeToggle } from './ModeToggle'
 import SearchInput from './SearchInput'
 import GenreDropdown from './GenreDropdown'
