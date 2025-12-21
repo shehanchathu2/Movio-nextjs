@@ -42,15 +42,21 @@ export async function getTopRatedMovie() {
     return await fetchFromTMDB(url, 3600); 
  }
 
-export async function getDiscoverMovie(id?:string,keyword?:string) {
+export async function getDiscoverMovie(id?: string, keyword?: string) {
     const url = new URL("https://api.themoviedb.org/3/discover/movie");
 
-    keyword && url.searchParams.set("with_keywords", keyword);
-    id && url.searchParams.set("with_genres", id);
+    if (keyword) {
+        url.searchParams.set("with_keywords", keyword);
+    }
 
-    const data = await fetchFromTMDB(url, 86400); 
+    if (id) {
+        url.searchParams.set("with_genres", id);
+    }
+
+    const data = await fetchFromTMDB(url, 86400);
     return data.results;
 }
+
 
 
 export async function getSearchdMovies(term:string) {
